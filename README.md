@@ -79,8 +79,9 @@ GPL-3.0 (see `LICENSE`). The formalization itself is published by its author und
 Apache-2.0 (github.com/leanprover-community/riemann-hypothesis); this application does
 not contain it, it downloads it.
 
-Papers and notes written with this tool by students in Zerava's reading programme are
-published separately under CC-BY-4.0.
+Papers and module cards written with this tool by students in Zerava's reading
+programme are published in github.com/zeravatechnologies/riman-reading-room under
+CC-BY-4.0.
 
 ## Origin
 
