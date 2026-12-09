@@ -1,0 +1,15 @@
+## 6. What does not hold up, or is weak
+
+[OURS] **No proof to read.** There are 12 million lines of code without a single comment and without a published text. Lean can confirm that every step is correct, but it cannot explain the idea.
+
+[OURS] **Bypassing the elaborator.** The tactic `kexactB` (defined in the project itself) inserts a proof without the elaborator's type check: 120 places in 40 files. `kcopy` (7) and `run_tac` (30 places) do something similar. The kernel still checks every declaration, so this does not by itself make a false proof — but it means the kernel is the only barrier, and that is why independent kernels (nanoda, con-leche, lean4lean) matter here.
+
+[OURS] **Heavy proofs.** The whole project sets maxHeartbeats to 4,000,000 (Lean's default is 200,000), and 41,000 files set their own value, at most 64,000,000. The proofs are written for a machine to compute for a long time, not for a person to follow.
+
+[CITED] **Build without a sandbox.** The first complete build (from which the export for the independent kernels was also made) was done on cloud machines without a sandbox. The code itself contains nothing dangerous (see above), but this is a caveat.
+
+[CITED] **Scope.** "GRH" here means Dirichlet L-functions only. Dedekind, Hecke and general automorphic L-functions are not in the statements.
+
+[OURS] **Dependence on Mathlib.** The statement is exactly as good as Mathlib's definition of the zeta function and of L-functions. If there is an error there, the check checks a wrong statement. This is a general caveat of every formal proof, but here there is no human text that would soften it.
+
+[OURS] **Disproportionately large areas.** Development.SomeTheory alone has 90,000 files. The community later removed part of the code as unnecessary.

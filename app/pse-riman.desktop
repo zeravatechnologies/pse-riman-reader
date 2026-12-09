@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=PSE RIMAN
+Comment=Reading the Lean formalization of the Riemann Hypothesis
+Exec=pse-riman
+Icon=pse-riman
+Terminal=false
+Categories=Science;Education;

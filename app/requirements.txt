@@ -1,0 +1,9 @@
+# PSE RIMAN — Python packages (into app/.venv; nothing system-wide)
+PySide6>=6.5
+pypdf>=4
+python-docx>=1.1
+pytest>=7          # tests (development only)
+pyinstaller>=6     # building the .deb (development only)
+# Optional, local GGUF through llama-cpp (CPU with AVX2). On CPUs without AVX2
+# (e.g. i3-2330M) use Ollama instead — the AI tab imports the GGUF into Ollama.
+#   pip install --only-binary :all: --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu llama-cpp-python

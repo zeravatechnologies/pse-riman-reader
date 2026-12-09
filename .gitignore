@@ -1,0 +1,13 @@
+/data/
+/models/
+/tools/
+/work/
+/vault/
+app/.venv/
+app/build/
+app/dist/
+app/*.spec
+app/*.deb
+__pycache__/
+*.pyc
+.pytest_cache/
